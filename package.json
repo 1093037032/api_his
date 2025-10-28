@@ -3,5 +3,8 @@
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "oracledb": "^6.10.0"
+  },
+  "scripts": {
+    "start": "node app.js"
   }
 }
